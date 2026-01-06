@@ -1,0 +1,30 @@
+{
+  "name": "sapui5-i18n-resolver",
+  "version": "1.0.0",
+  "description": "High-performance i18n placeholder resolver for SAPUI5/OpenUI5",
+  "main": "dist/sapui5-i18n-resolver.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "sapui5",
+    "openui5",
+    "i18n",
+    "json",
+    "resolver"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-terser": "^0.4.0",
+    "rollup": "^4.0.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.3.3"
+  }
+}

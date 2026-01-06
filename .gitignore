@@ -1,0 +1,72 @@
+# =========================
+# Node / NPM
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+lib/
+esm/
+cjs/
+out/
+coverage/
+
+# If you generate declaration files separately
+*.tsbuildinfo
+
+# =========================
+# TypeScript (if used)
+# =========================
+*.d.ts.map
+*.map
+
+# =========================
+# Bundlers / Tools
+# =========================
+.rollup.cache/
+.parcel-cache/
+.cache/
+.vite/
+
+# =========================
+# Test artifacts
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+package-lock.json
