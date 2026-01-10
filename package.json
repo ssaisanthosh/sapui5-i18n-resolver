@@ -7,6 +7,7 @@
     "dist"
   ],
   "scripts": {
+    "preinstall": "rollup -c",
     "postinstall": "node scripts/postinstall.js",
     "build": "rollup -c"
   },
